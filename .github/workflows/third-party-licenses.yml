@@ -12,3 +12,5 @@ jobs:
     with:
       # dockerfile: docker/actinia-core-alpine/Dockerfile
       requirements: requirements.txt
+    permissions:
+      contents: write
